@@ -1,7 +1,7 @@
 {
   "sources": {
-    "zhuhaiuk/nodes.txt": 3,
-    "zhuhaiuk/clash_config": 6,
+    "zhuhaiuk/nodes.txt": 10,
+    "zhuhaiuk/clash_config": 8,
     "snakem982/clash-meta": 59,
     "snakem982/v2ray": 59,
     "ebrasha/all-type": 0,
@@ -18,13 +18,13 @@
   },
   "ok": 7,
   "fail": 8,
-  "total_links": 2555,
-  "unique_links": 2381,
+  "total_links": 2564,
+  "unique_links": 2415,
   "by_scheme": {
-    "hysteria2": 38,
-    "ss": 92,
-    "trojan": 335,
-    "vless": 957,
-    "vmess": 959
+    "hysteria2": 40,
+    "ss": 91,
+    "trojan": 339,
+    "vless": 980,
+    "vmess": 965
   }
 }
