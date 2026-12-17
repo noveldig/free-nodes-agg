@@ -1,7 +1,7 @@
 {
   "sources": {
-    "zhuhaiuk/nodes.txt": 8,
-    "zhuhaiuk/clash_config": 8,
+    "zhuhaiuk/nodes.txt": 5,
+    "zhuhaiuk/clash_config": 7,
     "snakem982/clash-meta": 64,
     "snakem982/v2ray": 64,
     "ebrasha/all-type": 0,
@@ -12,19 +12,19 @@
     "Barabama/merged": 0,
     "Barabama/merged-txt": 0,
     "anaer/Sub": 2446,
-    "ermaozi/get_subscribe": 391,
+    "ermaozi/get_subscribe": 390,
     "Barabama/nodev2ray": 0,
     "xrayvip/free.txt": 80
   },
   "ok": 7,
   "fail": 8,
-  "total_links": 3061,
-  "unique_links": 2907,
+  "total_links": 3056,
+  "unique_links": 2937,
   "by_scheme": {
-    "hysteria2": 31,
-    "ss": 221,
-    "trojan": 345,
-    "vless": 1127,
-    "vmess": 1183
+    "hysteria2": 28,
+    "ss": 219,
+    "trojan": 341,
+    "vless": 1138,
+    "vmess": 1211
   }
 }
